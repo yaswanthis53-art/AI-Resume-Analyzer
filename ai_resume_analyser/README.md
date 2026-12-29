@@ -73,4 +73,4 @@ Keep the key private. Never commit `.env` or paste the key into source code.
 
 ## Author
 
-Add your name and GitHub profile here before publishing.
+Seelam Yaswanthi
